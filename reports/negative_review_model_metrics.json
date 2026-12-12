@@ -1,0 +1,79 @@
+{
+  "run_at": "2026-12-12T15:49:12.258040+00:00",
+  "selected_model": "tfidf_logreg_C10",
+  "threshold": 0.5,
+  "negative_share": 0.1671,
+  "split_sizes": {
+    "train": 29922,
+    "validation": 9975,
+    "test": 9975,
+    "train_plus_validation": 39897
+  },
+  "validation_results": [
+    {
+      "model": "tfidf_logreg_C10",
+      "accuracy": 0.9215,
+      "precision": 0.7409,
+      "recall": 0.8151,
+      "f1": 0.7762,
+      "roc_auc": 0.9636,
+      "pr_auc": 0.8522
+    },
+    {
+      "model": "tfidf_logreg_C1",
+      "accuracy": 0.9132,
+      "precision": 0.6881,
+      "recall": 0.8782,
+      "f1": 0.7716,
+      "roc_auc": 0.9642,
+      "pr_auc": 0.8509
+    },
+    {
+      "model": "tfidf_logreg_C0.1",
+      "accuracy": 0.8935,
+      "precision": 0.6274,
+      "recall": 0.8926,
+      "f1": 0.7369,
+      "roc_auc": 0.955,
+      "pr_auc": 0.8197
+    },
+    {
+      "model": "tfidf_naive_bayes",
+      "accuracy": 0.8662,
+      "precision": 0.961,
+      "recall": 0.2071,
+      "f1": 0.3407,
+      "roc_auc": 0.9503,
+      "pr_auc": 0.8214
+    },
+    {
+      "model": "baseline_majority_class",
+      "accuracy": 0.833,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.167
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.922,
+    "precision": 0.7255,
+    "recall": 0.8578,
+    "f1": 0.7861,
+    "roc_auc": 0.9672,
+    "pr_auc": 0.8584
+  },
+  "test_f1_95ci": [
+    0.7714,
+    0.8011
+  ],
+  "baseline_test_metrics": {
+    "accuracy": 0.8329,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5,
+    "pr_auc": 0.1671
+  }
+}
