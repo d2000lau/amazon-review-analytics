@@ -43,6 +43,8 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
+    
+    
 
   airflow-init:
     <<: *airflow-common
@@ -66,6 +68,21 @@ services:
   airflow-scheduler:
     <<: *airflow-common
     command: scheduler
+
+  
+  jupyter:
+    <<: *airflow-common
+    environment:
+      <<: *airflow-env
+      JUPYTER_CONFIG_DIR: /tmp/jupyter/config
+      JUPYTER_DATA_DIR: /tmp/jupyter/data
+      JUPYTER_RUNTIME_DIR: /tmp/jupyter/runtime
+      IPYTHONDIR: /tmp/ipython
+      MPLCONFIGDIR: /tmp/matplotlib
+    command: bash -c "jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --ServerApp.root_dir=/opt/airflow/project"
+    ports:
+      - "127.0.0.1:8888:8888"
+
 
 volumes:
   postgres-data:
